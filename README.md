@@ -1,2 +1,2 @@
-# Juft-game
+# index.html
 Gamee
